@@ -15,7 +15,7 @@ The beta is not code-signed yet, so:
 1. Your browser may say the file "isn't commonly downloaded". In Edge: **…** › **Keep** › **Show more** › **Keep anyway**. In Chrome: **Keep**.
 2. When you open it, Windows may say **"Windows protected your PC"**. Click **More info**, check the name says `XENON-Setup-…exe`, then **Run anyway**.
 
-The full setup guide and the tester pack are attached to each release.
+The full [setup guide](guide/XENON-setup-guide.pdf) and [tester pack](guide/XENON-tester-pack.pdf) are in this repository and attached to each release.
 
 ## Feedback
 
